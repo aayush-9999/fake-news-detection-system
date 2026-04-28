@@ -1,0 +1,12 @@
+datasets
+__pycache__
+notebooks/.ipynb_checkpoints
+backend/__pycache__
+backend/services/__pycache__
+backend/models/__pycache__
+test_model.py
+test.py
+venv_gpu
+venv
+models
+
