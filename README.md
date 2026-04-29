@@ -6,7 +6,7 @@ This project detects whether news is **Real or Fake** using:
 
 * DistilBERT (Transformer model)
 * FastAPI (Backend API)
-* Streamlit (Frontend UI)
+* React (Frontend UI)
 
 ---
 
@@ -50,7 +50,7 @@ http://127.0.0.1:8000/docs
 ## ▶️ Run Frontend
 
 ```
-python -m streamlit run app/11_streamlit_app.py
+npm start
 ```
 
 ---
@@ -67,6 +67,6 @@ Download model from:
 
 * Python
 * FastAPI
-* Streamlit
+* React
 * Transformers (DistilBERT)
 * BeautifulSoup
