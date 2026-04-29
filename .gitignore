@@ -9,4 +9,5 @@ test.py
 venv_gpu
 venv
 models
+*.png
 
