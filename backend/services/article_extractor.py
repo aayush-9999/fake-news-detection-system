@@ -16,7 +16,7 @@ logging.getLogger("nodriver").setLevel(logging.CRITICAL)
 logging.getLogger("websockets").setLevel(logging.CRITICAL)
 
 
-SCRAPER_API_KEY = "02f98cc0f6225b51d9692b6219a0eb93"
+SCRAPER_API_KEY = "YOURAPIKEY"
 
 
 # ============================================
